@@ -1,0 +1,1 @@
+{"bytes": 256, "decision": "demote", "path": "stale-claim.md", "rank": "B", "reasons": ["contains_old_year_without_precise_review_date:2018", "absolute_language_without_visible_source"], "reviewed_at": "2026-05-04T05:44:17+00:00", "sha256": "544455696da10724de90b1d2c9f2332df31146f89f045f3940760df1f1fd9084"}
